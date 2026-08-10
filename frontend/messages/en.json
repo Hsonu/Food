@@ -1,0 +1,303 @@
+{
+  "metadata": {
+    "title": "TMA Agricultural | Premium Fresh Produce in Dubai",
+    "description": "TMA Agricultural — Growing premium fresh vegetables and agricultural products with care, quality, and sustainable practices in Dubai, UAE."
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "products": "Products",
+    "farms": "Farms",
+    "sustainability": "Sustainability",
+    "quality": "Quality",
+    "contact": "Contact",
+    "contactUs": "Contact Us",
+    "langSwitch": "العربية"
+  },
+  "hero": {
+    "headline": "Growing Freshness.",
+    "headlineLine2": "Delivering Excellence.",
+    "subtext": "Premium fresh produce cultivated with care, quality and sustainable agricultural practices.",
+    "cta1": "Explore Our Products",
+    "cta2": "Contact Us",
+    "scrollDown": "Scroll to explore"
+  },
+  "brandIntro": {
+    "tag": "About TMA Agricultural",
+    "headline": "Rooted in Nature.",
+    "headlineLine2": "Driven by Quality.",
+    "description": "TMA Agricultural is a Dubai-based agricultural company dedicated to growing premium fresh vegetables and produce. With a commitment to sustainable farming, careful cultivation, and uncompromising quality standards, we ensure that every product reaching our clients meets the highest benchmarks of freshness and excellence.",
+    "description2": "From our carefully managed fields to the tables of Dubai's finest establishments, we bridge the gap between nature's bounty and premium dining experiences.",
+    "stats": {
+      "products": "Premium Products",
+      "productsValue": "7+",
+      "quality": "Quality Focused",
+      "qualityValue": "100%",
+      "sustainability": "Sustainable Practices",
+      "sustainabilityValue": "360°",
+      "location": "Based in Dubai",
+      "locationValue": "UAE"
+    }
+  },
+  "products": {
+    "tag": "Our Products",
+    "headline": "Premium Fresh Produce",
+    "subtext": "Cultivated with care and precision, our range of fresh agricultural products represents the finest quality available in the region.",
+    "viewAll": "View All Products",
+    "explore": "Explore Product",
+    "requestInfo": "Request Information",
+    "contactTeam": "Contact Our Team",
+    "items": {
+      "potato": {
+        "name": "Potato",
+        "slug": "potato",
+        "shortDesc": "Premium quality potatoes grown with precision in nutrient-rich soils for exceptional taste and texture.",
+        "overview": "Our potatoes are cultivated in carefully prepared, nutrient-rich soils using modern agricultural techniques. Each potato is grown to achieve optimal size, texture, and flavour — delivering consistency that Dubai's top restaurants and hotels demand.",
+        "growingProcess": "From seed selection to harvest, our potato cultivation follows a meticulous process. We use high-quality seed potatoes, maintain optimal soil moisture, and implement integrated pest management to ensure healthy, chemical-free growth cycles.",
+        "quality": "Every batch undergoes rigorous quality checks for size uniformity, skin integrity, and internal quality. We maintain cold chain standards from harvest to delivery.",
+        "freshness": "Harvested at peak maturity and delivered within hours to maintain maximum freshness, nutritional value, and natural flavour.",
+        "availability": "Available year-round with consistent supply to meet bulk and retail demands across Dubai and the UAE."
+      },
+      "tomato": {
+        "name": "Tomato",
+        "slug": "tomato",
+        "shortDesc": "Vine-ripened tomatoes bursting with natural flavour, cultivated in controlled environments.",
+        "overview": "Our tomatoes are vine-ripened to perfection, ensuring rich colour, firm texture, and naturally sweet flavour. Grown in carefully controlled environments, they meet the exacting standards of premium food establishments.",
+        "growingProcess": "We employ modern greenhouse techniques combined with natural growing methods. Our tomato plants receive optimal sunlight, water, and nutrients through precision agriculture systems.",
+        "quality": "Each tomato is hand-inspected for colour, firmness, and size. We maintain strict grading standards to deliver only premium-quality produce.",
+        "freshness": "Picked at the peak of ripeness and rapidly cooled to preserve flavour, nutrients, and shelf life.",
+        "availability": "Consistent year-round supply with seasonal peak varieties available on request."
+      },
+      "greenChilli": {
+        "name": "Green Chilli",
+        "slug": "green-chilli",
+        "shortDesc": "Fresh, aromatic green chillies with the perfect balance of heat and flavour.",
+        "overview": "Our green chillies are known for their vibrant colour, crisp texture, and balanced heat profile. Ideal for culinary applications across Middle Eastern, Indian, and international cuisines.",
+        "growingProcess": "Grown in warm, well-drained soils with careful irrigation management. Our chilli plants are nurtured to produce consistent heat levels and optimal pod sizes.",
+        "quality": "Strict quality controls ensure uniform colour, firmness, and heat levels. Each harvest is tested for freshness and safety standards.",
+        "freshness": "Harvested daily during peak season and delivered same-day to preserve crunch and aroma.",
+        "availability": "Available throughout the growing season with reliable supply commitments."
+      },
+      "redChilli": {
+        "name": "Red Chilli",
+        "slug": "red-chilli",
+        "shortDesc": "Fully ripened red chillies with deep colour and rich, complex heat.",
+        "overview": "Our red chillies are left to ripen fully on the vine, developing deep red colour and complex heat profiles. They are prized by chefs and food producers for their intensity and visual appeal.",
+        "growingProcess": "Extended vine-ripening produces superior colour and capsaicin content. We manage growing conditions meticulously to achieve consistent quality across batches.",
+        "quality": "Every batch is graded for colour depth, moisture content, and heat intensity. Only premium-grade chillies bear the TMA Agricultural name.",
+        "freshness": "Processed immediately after harvest to retain colour, heat, and nutritional properties.",
+        "availability": "Seasonal availability with advance booking options for bulk orders."
+      },
+      "mint": {
+        "name": "Mint",
+        "slug": "mint",
+        "shortDesc": "Aromatic fresh mint leaves, hand-harvested for maximum fragrance and culinary appeal.",
+        "overview": "Our mint is cultivated for its exceptional aroma, vibrant green leaves, and clean, refreshing flavour. A staple in beverages, salads, and Middle Eastern cuisine, our mint is a favourite among Dubai's top culinary establishments.",
+        "growingProcess": "Grown in moisture-rich beds with natural shade management, our mint plants are harvested at the ideal growth stage to maximize essential oil content and leaf quality.",
+        "quality": "Hand-sorted to remove any damaged or discoloured leaves. We deliver only the most aromatic, visually perfect mint sprigs.",
+        "freshness": "Cut fresh each morning and delivered in temperature-controlled packaging to preserve fragrance and crispness.",
+        "availability": "Year-round availability with peak quality during cooler months."
+      },
+      "greenVegetables": {
+        "name": "Green Vegetables",
+        "slug": "green-vegetables",
+        "shortDesc": "A curated selection of premium leafy greens and fresh green vegetables.",
+        "overview": "Our green vegetable range includes premium leafy greens, herbs, and assorted green produce cultivated using sustainable methods. Each variety is selected for nutritional density, flavour, and visual quality.",
+        "growingProcess": "Using a combination of open-field and protected cultivation methods, we grow a diverse range of green vegetables year-round, ensuring consistent quality regardless of season.",
+        "quality": "Rigorous post-harvest handling includes washing, grading, and cold-chain management to deliver pristine produce to every client.",
+        "freshness": "Harvested and packed on the same day, our green vegetables arrive at your doorstep with maximum freshness and nutritional value intact.",
+        "availability": "Full range available year-round. Seasonal specialities available on request."
+      },
+      "cucumber": {
+        "name": "Cucumber",
+        "slug": "cucumber",
+        "shortDesc": "Crisp, refreshing cucumbers grown in optimal conditions for superior taste and texture.",
+        "overview": "Our cucumbers are grown in controlled environments to achieve perfect crispness, uniform shape, and refreshing taste. Popular across salads, juices, and garnishes, they are a premium staple for food businesses.",
+        "growingProcess": "Cultivated using trellising systems in greenhouse environments, our cucumbers receive precise watering, nutrition, and temperature management for consistent results.",
+        "quality": "Each cucumber meets strict size, colour, and firmness standards. We reject any produce that doesn't meet our premium benchmarks.",
+        "freshness": "Harvested at peak crispness and delivered in temperature-controlled logistics to maintain freshness from field to fork.",
+        "availability": "Year-round supply with capacity for large-volume orders."
+      }
+    }
+  },
+  "farms": {
+    "tag": "Our Farms",
+    "headline": "From Our Fields",
+    "headlineLine2": "to Your Table",
+    "subtext": "Experience the journey of premium produce — from carefully managed fields to the finest establishments in Dubai.",
+    "process": {
+      "seed": {
+        "title": "Seed Selection",
+        "desc": "Premium seed varieties chosen for quality, yield, and regional suitability."
+      },
+      "growth": {
+        "title": "Careful Growth",
+        "desc": "Precision agriculture techniques ensure optimal growing conditions throughout the cycle."
+      },
+      "harvest": {
+        "title": "Expert Harvest",
+        "desc": "Harvested at peak maturity by experienced teams to maximize quality and freshness."
+      },
+      "quality": {
+        "title": "Quality Assurance",
+        "desc": "Multi-stage quality checks and grading ensure only premium produce moves forward."
+      },
+      "delivery": {
+        "title": "Premium Delivery",
+        "desc": "Temperature-controlled logistics deliver farm-fresh produce directly to your business."
+      }
+    }
+  },
+  "sustainability": {
+    "tag": "Sustainability",
+    "headline": "Growing Responsibly",
+    "subtext": "We believe that premium quality and environmental stewardship go hand in hand.",
+    "pillars": {
+      "water": {
+        "title": "Water-Conscious Agriculture",
+        "desc": "Advanced irrigation systems minimize water usage while maintaining optimal crop hydration."
+      },
+      "farming": {
+        "title": "Responsible Farming",
+        "desc": "Integrated pest management and natural fertilization reduce environmental impact."
+      },
+      "local": {
+        "title": "Fresh Local Produce",
+        "desc": "Growing locally reduces transportation emissions and ensures maximum freshness."
+      },
+      "practices": {
+        "title": "Sustainable Practices",
+        "desc": "Continuous improvement in farming methods to align with global sustainability standards."
+      },
+      "waste": {
+        "title": "Reduced Waste",
+        "desc": "Efficient harvesting and processing minimize waste across our entire supply chain."
+      },
+      "soil": {
+        "title": "Soil Care",
+        "desc": "Crop rotation and soil enrichment programs maintain long-term soil health and fertility."
+      }
+    }
+  },
+  "quality": {
+    "tag": "Quality & Standards",
+    "headline": "Quality You Can Trust",
+    "subtext": "Every product bearing the TMA Agricultural name meets the highest standards of freshness, safety, and consistency.",
+    "pillars": {
+      "freshness": {
+        "title": "Guaranteed Freshness",
+        "desc": "From harvest to delivery, cold-chain management preserves peak freshness."
+      },
+      "control": {
+        "title": "Quality Control",
+        "desc": "Multi-point inspection systems ensure consistent quality across every batch."
+      },
+      "cultivation": {
+        "title": "Careful Cultivation",
+        "desc": "Precision farming techniques optimize growth conditions for superior produce."
+      },
+      "standards": {
+        "title": "Consistent Standards",
+        "desc": "Standardized processes guarantee uniform quality regardless of volume."
+      },
+      "hygiene": {
+        "title": "Hygiene Excellence",
+        "desc": "Strict hygiene protocols from field to fork ensure food safety at every stage."
+      },
+      "supply": {
+        "title": "Reliable Supply",
+        "desc": "Year-round production capabilities ensure uninterrupted supply to our partners."
+      }
+    }
+  },
+  "dubai": {
+    "headline": "Premium Agricultural Solutions",
+    "headlineLine2": "for Dubai and Beyond",
+    "subtext": "Trusted by Dubai's finest hotels, restaurants, supermarkets, and food businesses. TMA Agricultural delivers premium fresh produce with the reliability and quality that world-class establishments demand.",
+    "cta": "Partner With Us"
+  },
+  "contact": {
+    "tag": "Get In Touch",
+    "headline": "Let's Grow Together",
+    "subtext": "Whether you're a hotel, restaurant, supermarket, or food distributor — we'd love to discuss how TMA Agricultural can serve your needs.",
+    "form": {
+      "name": "Full Name",
+      "company": "Company Name",
+      "email": "Email Address",
+      "phone": "Phone Number",
+      "product": "Product Interest",
+      "productPlaceholder": "Select a product",
+      "message": "Your Message",
+      "submit": "Send Inquiry",
+      "sending": "Sending...",
+      "success": "Thank you! Your inquiry has been submitted successfully. Our team will be in touch shortly.",
+      "error": "Something went wrong. Please try again or contact us directly."
+    },
+    "whatsapp": "Chat on WhatsApp",
+    "info": {
+      "email": "Email",
+      "phone": "Phone",
+      "location": "Location",
+      "hours": "Business Hours",
+      "hoursValue": "Sunday — Thursday, 8:00 AM — 6:00 PM"
+    }
+  },
+  "footer": {
+    "description": "TMA Agricultural is a Dubai-based premium agricultural company growing and supplying fresh, high-quality vegetables and produce with sustainable practices.",
+    "quickLinks": "Quick Links",
+    "ourProducts": "Our Products",
+    "getInTouch": "Get In Touch",
+    "newsletter": "Newsletter",
+    "newsletterText": "Subscribe for updates on our latest produce and agricultural insights.",
+    "emailPlaceholder": "Enter your email",
+    "subscribe": "Subscribe",
+    "rights": "All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  },
+  "about": {
+    "heroTag": "About TMA Agricultural",
+    "heroHeadline": "Cultivating Excellence",
+    "heroHeadlineLine2": "Since Day One",
+    "heroSubtext": "TMA Agricultural is a premier Dubai-based agricultural company committed to growing the finest fresh produce through innovative farming practices and unwavering dedication to quality.",
+    "mission": {
+      "tag": "Our Mission",
+      "headline": "Excellence in Every Harvest",
+      "text": "Our mission is to cultivate and deliver premium-quality fresh produce that meets the exacting standards of Dubai's finest establishments. Through sustainable farming practices, advanced agricultural techniques, and an uncompromising commitment to quality, we aim to be the most trusted agricultural partner in the region.",
+      "text2": "We believe that great food begins at the source. That's why every step of our process — from seed selection to final delivery — is designed to preserve the natural goodness, flavour, and nutritional value of our produce."
+    },
+    "values": {
+      "tag": "Our Values",
+      "headline": "What Drives Us",
+      "quality": {
+        "title": "Uncompromising Quality",
+        "desc": "Every product meets rigorous quality standards before it bears the TMA Agricultural name."
+      },
+      "sustainability": {
+        "title": "Sustainable Growth",
+        "desc": "We farm with tomorrow in mind, implementing practices that protect and enrich our environment."
+      },
+      "innovation": {
+        "title": "Agricultural Innovation",
+        "desc": "We embrace modern farming technologies to improve yield, quality, and efficiency."
+      },
+      "trust": {
+        "title": "Trusted Partnership",
+        "desc": "We build lasting relationships with our clients based on reliability, consistency, and transparency."
+      }
+    }
+  },
+  "admin": {
+    "login": "Admin Login",
+    "username": "Username",
+    "password": "Password",
+    "signIn": "Sign In",
+    "dashboard": "Dashboard",
+    "inquiries": "Inquiries",
+    "products": "Products",
+    "logout": "Logout",
+    "totalInquiries": "Total Inquiries",
+    "totalProducts": "Total Products",
+    "recentInquiries": "Recent Inquiries"
+  }
+}
